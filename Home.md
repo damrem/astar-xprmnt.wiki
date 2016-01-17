@@ -56,3 +56,8 @@ Encapsulate the physics engine.
 
 ## RenderSystem
 
+# system order
+
+* ApertureToPolygonSystem
+* PolygonToPhysicsSystem
+* PolygonToGraphicsSystem
